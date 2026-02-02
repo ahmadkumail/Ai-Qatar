@@ -26,14 +26,10 @@ const ServiceCard = ({ title, description, icon: Icon, category }: ServiceCardPr
           <p className="text-sm text-muted-foreground line-clamp-2 mb-4">
             {description}
           </p>
-          <Button 
-            variant="ghost" 
-            size="sm" 
-            className="p-0 h-auto text-primary hover:text-primary/80 group/btn"
-          >
+          <button className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-secondary transition-colors duration-200 group/btn mt-1">
             Learn more
-            <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
-          </Button>
+            <ArrowRight className="h-4 w-4 transition-all duration-200 group-hover/btn:translate-x-1 group-hover/btn:text-secondary" />
+          </button>
         </div>
       </div>
     </div>
